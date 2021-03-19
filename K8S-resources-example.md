@@ -86,3 +86,14 @@ spec:
     - name: auth-server
       port: 9443
 ```
+
+If you want to add extra security check, add following env variable to deployment spec:
+
+```yaml
+- name: AUTH_VALIDATE_LEEWAY
+  value: "10"
+- name: AUTH_VALIDATE_ISS
+  value: https://sts.windows.net/xxxxx-xxxxxx-xxxxxx-xxxxxxx/
+- name: AUTH_VALIDATE_AUD
+  value: xxxx-xxxxxxx-xxxxxxx-xxxxxx-xxxx
+```
