@@ -96,4 +96,6 @@ If you want to add extra security check, add following env variable to deploymen
   value: https://issuer.com/xxxxx-xxxxxx-xxxxxx-xxxxxxx/
 - name: AUTH_VALIDATE_AUD
   value: xxxx-xxxxxxx-xxxxxxx-xxxxxx-xxxx
+- name: AUTH_REQUIRED_ROLE
+  value: admin
 ```
